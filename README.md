@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi 👋, I'm B. Venkata Sandeep Reddy
 
-<!--
-**Sandeepreddy-21/Sandeepreddy-21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (AI & ML) Student at GITAM University
 
-Here are some ideas to get you started:
+## 💻 Skills
+- Java
+- Python
+- SQL
+- HTML
+- CSS
+- JavaScript
+- Machine Learning
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+- AI-Based Food Waste Reduction System
+- Online Book Store
+- Hospital Management System
+- Bike Finance Management App
+
+## 📫 Connect with Me
+- Email: sandeepreddy2122@gmail.com
+- LinkedIn: https://www.linkedin.com/in/sandeepreddybv/
